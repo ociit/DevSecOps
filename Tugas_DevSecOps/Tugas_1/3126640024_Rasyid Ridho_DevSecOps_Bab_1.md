@@ -62,30 +62,30 @@ Dikarenakan lingkungan dasar sistem operasi yang dibutuhkan adalah menggunakan l
 
 Adapun beberapa informasi dokumentasi dan tahapan instalasi dari WSL dapat dilihat secara online melalui laman https://learn.microsoft.com/en-us/windows/wsl/install. Instalasi WSL dapat diawali dengan menuliskan perintah ```wsl --install``` pada powershell yang telah diberi akses sebagai administrator. Kemudian setelah instalasi berhasil, gunakan perintah ```wsl --version``` untuk mengecek apakah WSL sudah terpasang dengan sesuai. Selanjutnya adalah mengunduh distro linux untuk yang akan digunakan dari WSL, gunakan perintah ```wsl --list --online``` untuk melihat list dari distro linux yang tersedia untuk diunduh. Setelah menentukan pilihan distro, unduh distro yang diinginkan menggunakan perintah ```wsl --install -d [NamaDistro]```. Terakhir, untuk melihat list dari distribusi linux yang telah terpasang beserta versinya dapat menggunakan perintah ```wsl --list --verbose```, gunakan perintah ```wsl.exe``` atau ```wsl.exe --distribution [NamaDistro]``` untuk menjalankan linux dengan distro default atau spesifik.
 
-*Gambar 1. Mengecek versi wsl, list distro yang available, dan status distro yang telah terpasang*
+![gambar1.2](<assets/gambar1_2.png>)
 
+*Gambar 1.2 Mengecek versi wsl, list distro yang available, dan status distro yang telah terpasang*
+##
 
-*Gambar 2. Masuk ke linux Ubuntu menggunakan wsl, mengecek (hasil pembuatan) direktori, mengecek*
+![gambar1.3](<assets/gambar1_3.png>)
 
-*versi docker*
+*Gambar 1.3 Masuk ke linux Ubuntu menggunakan wsl, mengecek (hasil pembuatan) direktori, mengecek versi docker*
+##
 
+![gambar1.4](<assets/gambar1_4.png>)
 
-*Gambar 3. Mengecek versi dari docker compose, cek versi git, cek versi openssl, cek versi curl, dan*
-
-*melihat fitur keamanan yang digunakan untuk melindungi docker*
-
+*Gambar 1.4 Mengecek versi dari docker compose, cek versi git, cek versi openssl, cek versi curl, dan melihat fitur keamanan yang digunakan untuk melindungi docker*
+##
 
 ## ANALISIS
 
-Hasil dari praktikum 1 berhasil membangun sebuah lingkungan laboratorium sesuai dengan
+Hasil dari praktikum 1 berhasil membangun sebuah lingkungan laboratorium sesuai dengan kebutuhan Mata Kuliah Workshop DevOps. Sistem Operasi Linux dengan versi Ubuntu 24.06 LTS berhasil dipasang menggunakan fitur WSL (Windows Subsystem for Linux) sehingga dapat menggunakan sumber daya 100% yang sama dengan yang digunakan oleh OS bawaan (Windows). Setelah instalasi WSL dan distro linux, pengecekan dan pembuatan folder dilakukan sesuai dengan arahan praktikum.
 
-kebutuhan Mata Kuliah Workshop DevOps. Sistem Operasi Linux dengan versi Ubuntu 24.06 LTS berhasil dipasang menggunakan fitur WSL (Windows Subsystem for Linux) sehingga dapat menggunakan sumber daya 100% yang sama dengan yang digunakan oleh OS bawaan (Windows). Setelah instalasi WSL dan distro linux, pengecekan dan pembuatan folder dilakukan sesuai dengan arahan praktikum.
+![gambar1.5](<assets/gambar1_5.png>)
+*Gambar 1.5 Run Docker Hello World*
+##
 
-*Gambar 4. Run Docker Hello World*
-
-Docker daemon juga sudah dapat diakses dibuktikan dengan gambar 4 yang menunjukkan hasil
-
-run dari image docker hello-world yang tersimpan secara lokal atau yang ada di docker hub.
+Docker daemon juga sudah dapat diakses dibuktikan dengan gambar 4 yang menunjukkan hasil run dari image docker hello-world yang tersimpan secara lokal atau yang ada di docker hub.
 
 
 ## EVALUASI & LATIHAN MANDIRI
@@ -100,7 +100,7 @@ DevSecOps merupakan sebuah sistem sisio-teknis yang mengintegrasikan elemen manu
 
 Sedangkan
 
-Kontrol yang benar-benar terverifikasi = klaim yang diikuti dengan adanya bukti (evidence) yang dapat diaudit.
+- Kontrol yang benar-benar terverifikasi = klaim yang diikuti dengan adanya bukti (evidence) yang dapat diaudit.
 
 Bukti ini dapat berupa bukti nyata seperti:
 
