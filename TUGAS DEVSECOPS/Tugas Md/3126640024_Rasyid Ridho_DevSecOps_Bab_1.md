@@ -1,38 +1,28 @@
-## BAB 1 : FONDASI TEORITIS DAN KERANGKA KERJA DEVSECOPS LAPORAN WORKSHOP DEVOPS
+# BAB 1 : FONDASI TEORITIS DAN KERANGKA KERJA DEVSECOPS LAPORAN WORKSHOP DEVOPS
+oleh: Rasyid Ridho (3126640024)
 
-## Rasyid Ridho (3126640024) Oleh:
+Dosen Pengajar: Dr. Ferry Astika Saputra, ST, M.Sc
 
-## Dr. Ferry Astika Saputra, ST, M.Sc Dosen Pengajar:
-
-## PROGRAM STUDI SARJANA TERAPAN LANJUT JENJANG TEKNIK DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA INFORMATIKA 2026
+PROGRAM STUDI SARJANA TERAPAN LANJUT JENJANG TEKNIK DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA INFORMATIKA 2026
 
 
 ## PENDAHULUAN
 
-Transformasi digital menuntut organisasi untuk mengembangkan perangkat lunak yang tidak
+Transformasi digital menuntut organisasi untuk mengembangkan perangkat lunak yang tidak hanya cepat, tetapi juga aman. Evolusi dari metode pengembangan tradisional (Waterfall) menuju Agile dan DevOps telah terbukti mampu meningkatkan kecepatan delivery aplikasi melalui otomatisasi Continuous Integration/Continuous Deployment (CI/CD). Namun, kecepatan ini memunculkan celah risiko yang besar apabila pengujian keamanan baru dilakukan pada tahap akhir menjelang rilis.
 
-hanya cepat, tetapi juga aman. Evolusi dari metode pengembangan tradisional (Waterfall) menuju Agile dan DevOps telah terbukti mampu meningkatkan kecepatan delivery aplikasi melalui otomatisasi Continuous Integration/Continuous Deployment (CI/CD). Namun, kecepatan ini memunculkan celah risiko yang besar apabila pengujian keamanan baru dilakukan pada tahap akhir menjelang rilis.
-
-Oleh karena itu, pendekatan DevSecOps hadir untuk mengintegrasikan kontrol keamanan secara
-
-berkelanjutan ke dalam seluruh siklus pengembangan. Praktikum ini dilaksanakan untuk menanamkan fondasi bahwa DevSecOps bukanlah sekadar sekumpulan tools pemindai otomatis, melainkan sebuah sistem sosio-teknis yang mengandalkan kolaborasi, budaya tanggung jawab bersama, dan ketersediaan bukti jaminan (evidence) yang dapat diaudit.
+Oleh karena itu, pendekatan DevSecOps hadir untuk mengintegrasikan kontrol keamanan secara berkelanjutan ke dalam seluruh siklus pengembangan. Praktikum ini dilaksanakan untuk menanamkan fondasi bahwa DevSecOps bukanlah sekadar sekumpulan tools pemindai otomatis, melainkan sebuah sistem sosio-teknis yang mengandalkan kolaborasi, budaya tanggung jawab bersama, dan ketersediaan bukti jaminan (evidence) yang dapat diaudit.
 
 Adapun tujuan dari pelaksanaan praktikum pengantar ini adalah sebagai berikut:
 
-- 1. Menjelaskan DevSecOps sebagai sebuah sistem sosio-teknis yang terintegrasi, bukan sekadar penambahan alat keamanan pada pipeline.
+1. Menjelaskan DevSecOps sebagai sebuah sistem sosio-teknis yang terintegrasi, bukan sekadar penambahan alat keamanan pada pipeline.
 
-- 2. Memetakan praktik DevSecOps dengan standar industri yang berlaku, seperti kerangka kerja NIST SSDF, panduan OWASP, dan jaminan SLSA.
+2. Memetakan praktik DevSecOps dengan standar industri yang berlaku, seperti kerangka kerja NIST SSDF, panduan OWASP, dan jaminan SLSA.
 
-- 3. Membedakan penerapan shift-left, shift-right, penetapan security gate, dan pengumpulan evidence yang valid.
+3. Membedakan penerapan shift-left, shift-right, penetapan security gate, dan pengumpulan evidence yang valid.
 
-- 4. Menyusun dan memverifikasi baseline (titik awal) laboratorium pengujian yang aman, terstandarisasi, dan siap digunakan untuk eksperimen selanjutnya.
+4. Menyusun dan memverifikasi baseline (titik awal) laboratorium pengujian yang aman, terstandarisasi, dan siap digunakan untuk eksperimen selanjutnya.
 
-Pada masa lampau, lulusan IT dari sudut pandang bisnis hanya sebatas solusi technical bagi bisnis
-
-dalam arti lulusan IT sebagai IT Support atau Tech Support yang membantu bisnis dalam segi penggunaan dan pemanfaatan teknologi. Namun, kian waktu pandangan akan IT semakin menjarah ke
-
-
-ranah core bisnis, yaitu sebagai Core Bisnis Support, seperti kebanyakan startup pada tahun 2020. Secara umum, bisnis terdiri atas 4 kuadran yang berhubungan. Pada kuadran Bisnis-Strategic, sekumpulan petinggi bisnis membangun sebuah rancangan bisnis dalam skala tertentu yang biasa disebut sebagai RENSTRA (Rencana Strategis). Kemudian pada kuadran IT-Strategic, bagian technology ataupun IT bisnis membangun sebuah rangkaian Master Plan dan juga Blueprint untuk menyelaraskan RENSTRA yang telah dibangun. Turun ke kuadran Bisnis-Operational, RENSTRA yang telah dibuat akan dieksekusi menjadi berbagai susun RENJA (rencana kerja). RENJA dan juga Master Plan atau Blueprint ini akan membentuk sebuah project-project yang nantinya akan dikerjakan oleh staff eksekutor dalam pekerjaan mereka, hal ini terdapat pada Kuadran IT-Operational.
+Pada masa lampau, lulusan IT dari sudut pandang bisnis hanya sebatas solusi technical bagi bisnis dalam arti lulusan IT sebagai IT Support atau Tech Support yang membantu bisnis dalam segi penggunaan dan pemanfaatan teknologi. Namun, kian waktu pandangan akan IT semakin menjarah ke ranah core bisnis, yaitu sebagai Core Bisnis Support, seperti kebanyakan startup pada tahun 2020. Secara umum, bisnis terdiri atas 4 kuadran yang berhubungan. Pada kuadran Bisnis-Strategic, sekumpulan petinggi bisnis membangun sebuah rancangan bisnis dalam skala tertentu yang biasa disebut sebagai RENSTRA (Rencana Strategis). Kemudian pada kuadran IT-Strategic, bagian technology ataupun IT bisnis membangun sebuah rangkaian Master Plan dan juga Blueprint untuk menyelaraskan RENSTRA yang telah dibangun. Turun ke kuadran Bisnis-Operational, RENSTRA yang telah dibuat akan dieksekusi menjadi berbagai susun RENJA (rencana kerja). RENJA dan juga Master Plan atau Blueprint ini akan membentuk sebuah project-project yang nantinya akan dikerjakan oleh staff eksekutor dalam pekerjaan mereka, hal ini terdapat pada Kuadran IT-Operational.
 
 Dalam ranah IT-Operational, digital transformation sangat berdampak pada alur operasional yang
 
