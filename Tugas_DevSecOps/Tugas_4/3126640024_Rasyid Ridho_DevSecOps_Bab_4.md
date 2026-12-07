@@ -1,29 +1,23 @@
-# **LAPORAN PRAKTIKUM WORKSHOP DEVOPS BAB 4: WEB SERVICE CONTAINER, REVERSE PROXY, DAN ENKRIPSI TLS (APACHE, NGINX, DAN FLASK API)** 
+# LAPORAN PRAKTIKUM WORKSHOP DEVOPS BAB 4: WEB SERVICE CONTAINER, REVERSE PROXY, DAN ENKRIPSI TLS (APACHE, NGINX, DAN FLASK API)
 
+Oleh: 
+- Rasyid Ridho (3126640024) 
+- Zhulva Priya Abhipraya (3126640034)
+- M. Bagas Prayogi (3126640057)
 
+Dosen Pengajar: Dr. Ferry Astika Saputra, ST, M.Sc 
 
-<!-- Start of picture text -->
-hs<br>pers<br><!-- End of picture text -->
+PROGRAM STUDI SARJANA TERAPAN LANJUT JENJANG TEKNIK INFORMATIKA DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA 2026
 
-Oleh: Zhulva Priya Abhipraya (3126640034) M. Bagas Prayogi (3126640057) Rasyid Ridho (3126640024) 
+##
 
-Dosen Pengajar: 
+## 1. PENDAHULUAN DAN TUJUAN PRAKTIKUM
 
-Dr. Ferry Astika Saputra, ST, M.Sc 
-
-# **PROGRAM STUDI SARJANA TERAPAN LANJUT JENJANG TEKNIK INFORMATIKA** 
-
-# **DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA** 
-
-**2026** 
-
-# **1. PENDAHULUAN DAN TUJUAN PRAKTIKUM** 
-
-## **1.1 Latar Belakang dan Konsep Boundary Aplikasi** 
+### 1.1 Latar Belakang dan Konsep Boundary Aplikasi 
 
 Web service dalam arsitektur terkontainerisasi bertindak sebagai titik batas (application boundary) yang menghubungkan pengguna eksternal dengan logika bisnis internal. Pada arsitektur modern berbasis DevSecOps, penataan web service tidak hanya berfokus pada penyajian konten, melainkan pada pembatasan permukaan serangan (attack surface reduction). Menggunakan Nginx sebagai Reverse Proxy di garis depan memungkinkan pemisahan peran secara tegas: Nginx menangani terminasi TLS, pemfilteran request, dan pengalihan trafik (routing), sedangkan layanan backend seperti Apache HTTP Server dan Flask API beroperasi di jaringan tertutup tanpa eksposur port publik secara langsung. 
 
-## **1.2 Perbandingan Arsitektur Nginx vs Apache HTTPD** 
+### 1.2 Perbandingan Arsitektur Nginx vs Apache HTTPD
 
 Dalam pengelolaan web service, memahami perbedaan arsitektur antara Apache HTTPD dan Nginx sangat penting untuk menentukan komponen yang tepat sesuai dengan kebutuhan layanan: 
 
@@ -35,15 +29,14 @@ Dalam pengelolaan web service, memahami perbedaan arsitektur antara Apache HTTPD
 |Reverse proxy|mod_proxy|proxy_pass built-in|
 |Use case lab|Virtual host dan<br>kompatibilitas .htaccess|Reverse proxy, static file, TLS<br>termination|
 
-
-
-## **1.3 Konsep Event-Driven Asynchronous pada Nginx** 
+### 1.3 Konsep Event-Driven Asynchronous pada Nginx 
 
 Berbeda dari model tradisional Apache yang menahan satu thread untuk setiap request HTTP yang masuk, Nginx menerapkan arsitektur Event-Driven Asynchronous berbasis Event Loop. Ketika request HTTP diterima, Nginx mendaftarkannya sebagai event I/O non-blocking. Worker process Nginx tidak duduk diam menunggu backend (Flask/Apache) memproses data, melainkan langsung kembali melayani request dari klien lain. Saat backend selesai memproses respons, OS mengirimkan sinyal pemicu (event trigger/data ready), dan Nginx meneruskan respons HTTP tersebut ke klien. Mekanisme ini memecahkan masalah C10K (Concurrent 10,000 connections) dengan konsumsi CPU dan RAM yang sangat efisien. 
 
 ## **1.4 HTTP, Routing, dan Header Terpercaya** 
 
-
+![gambar4_1](assets/gambar4_1.png)
+*Gambar4_1. Peta Konsep Reverse Proxy pada arsitektur web service*
 
 Berikut adalah arsitektur web service dimana reverse proxy bertindak sebagai batas keamanan utama (boundary) antara klien dan jaringan internal. Proksi menerima permintaan HTTP dari klien yang sah dan meneruskannya ke backend dengan menyematkan header spesifik seperti X-Forwarded-Proto dan X-Forwarded-For. Header ini krusial untuk mempertahankan konteks koneksi asli. Keberadaan proxy juga berfungsi sebagai lapisan mitigasi terhadap manipulasi lalu lintas jaringan. Terdapat skenario ancaman di mana penyerang (Attacker) mencoba mengeksploitasi sistem dengan menyisipkan _Fake Header_ secara langsung. Namun, alur tersebut menunjukkan bahwa injeksi ini ditolak atau tidak akan berhasil apabila konfigurasi proksi untuk X-Forwarded header diterapkan secara presisi. Konfigurasi ini memastikan bahwa aplikasi internal hanya memproses header yang telah disanitasi dan diteruskan oleh proksi yang sah. 
 
