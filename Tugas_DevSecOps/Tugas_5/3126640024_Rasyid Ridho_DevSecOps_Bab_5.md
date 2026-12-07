@@ -164,11 +164,11 @@ Buat ulang container tanpa menghapus volume, jalankan kembali container, dan lih
 
 ![gambar5_21](assets/gambar5_21.png)
 
-## 13. Backup & checksum 
+13. Backup & checksum 
 
 ![gambar5_22](assets/gambar5_22.png)
 
-## 14. Restore Test 
+14. Restore Test 
 
 Ambil dump yang terbaru dan jalankan script restore-test 
 
