@@ -1,10 +1,12 @@
 # BAB 1 : FONDASI TEORITIS DAN KERANGKA KERJA DEVSECOPS LAPORAN WORKSHOP DEVOPS
+
 oleh: Rasyid Ridho (3126640024)
 
 Dosen Pengajar: Dr. Ferry Astika Saputra, ST, M.Sc
 
 PROGRAM STUDI SARJANA TERAPAN LANJUT JENJANG TEKNIK DEPARTEMEN TEKNIK INFORMATIKA DAN KOMPUTER POLITEKNIK ELEKTRONIKA NEGERI SURABAYA INFORMATIKA 2026
 
+##
 
 ## PENDAHULUAN
 
@@ -40,6 +42,7 @@ Penerapan DevSecOps yang matang harus berakar pada kerangka kerja industri yang 
 
 Pengamanan aplikasi yang holistik membutuhkan kombinasi strategi shift-left (melakukan pengujian sedini mungkin pada fase penulisan kode agar perbaikan lebih murah dan cepat) dan shift-right (memantau keamanan secara aktif di lingkungan operasional nyata). Di sepanjang alur ini, ditempatkan security gate, yaitu aturan otomatis yang memutuskan apakah sebuah kode boleh lanjut atau harus diblokir berdasarkan toleransi risiko organisasi. Setiap gerbang keamanan ini wajib menghasilkan evidence atau bukti jaminan (seperti laporan scan dan daftar komponen SBOM) yang jelas, dapat dilacak, dan bisa dibaca oleh mesin untuk keperluan audit.
 
+##
 
 ## PRAKTIKUM 1
 
@@ -75,6 +78,7 @@ Adapun beberapa informasi dokumentasi dan tahapan instalasi dari WSL dapat dilih
 ![gambar1.4](<assets/gambar1_4.png>)
 
 *Gambar 1.4 Mengecek versi dari docker compose, cek versi git, cek versi openssl, cek versi curl, dan melihat fitur keamanan yang digunakan untuk melindungi docker*
+
 ##
 
 ## ANALISIS
@@ -87,6 +91,7 @@ Hasil dari praktikum 1 berhasil membangun sebuah lingkungan laboratorium sesuai 
 
 Docker daemon juga sudah dapat diakses dibuktikan dengan gambar 4 yang menunjukkan hasil run dari image docker hello-world yang tersimpan secara lokal atau yang ada di docker hub.
 
+##
 
 ## EVALUASI & LATIHAN MANDIRI
 
