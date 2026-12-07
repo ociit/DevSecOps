@@ -43,13 +43,9 @@ Pengamanan aplikasi yang holistik membutuhkan kombinasi strategi shift-left (mel
 
 ## PRAKTIKUM 1
 
-Arsitektur laboratorium dan prasyarat lingkungan yang dibutuhkan pada praktikum kali ini
+Arsitektur laboratorium dan prasyarat lingkungan yang dibutuhkan pada praktikum kali ini sekaligus sebagai lingkungan dasar Mata Kuliah Workshop DevOps adalah menggunakan menggunakan satu host Linux atau mesin virtual yang menjalankan Docker Engine dan Docker Compose. Lingkungan diperlakukan sebagai baseline terisolasi: versi sistem, resource, network, izin pengguna, dan status daemon dicatat sebelum eksperimen agar hasil dapat direproduksi.
 
-sekaligus sebagai lingkungan dasar Mata Kuliah Workshop DevOps adalah menggunakan menggunakan satu host Linux atau mesin virtual yang menjalankan Docker Engine dan Docker Compose. Lingkungan diperlakukan sebagai baseline terisolasi: versi sistem, resource, network, izin pengguna, dan status daemon dicatat sebelum eksperimen agar hasil dapat direproduksi.
-
-Arahan langkah praktikum eksploratif yang diberikan adalah menetapkan baseline laboratorium
-
-ke lingkungan yang akan digunakan untuk perkuliahan (laptop pribadi, fasilitas kampus, dll). Praktikum ini membuat direktori kerja tunggal dan merekam versi komponen. Rekaman versi diperlukan karena hasil scan dan perilaku tool dapat berubah. Jalankan pada host Linux/VM yang memang disiapkan untuk laboratorium. Script yang perlu dijalankan adalah seperti berikut,
+Arahan langkah praktikum eksploratif yang diberikan adalah menetapkan baseline laboratorium ke lingkungan yang akan digunakan untuk perkuliahan (laptop pribadi, fasilitas kampus, dll). Praktikum ini membuat direktori kerja tunggal dan merekam versi komponen. Rekaman versi diperlukan karena hasil scan dan perilaku tool dapat berubah. Jalankan pada host Linux/VM yang memang disiapkan untuk laboratorium. Script yang perlu dijalankan adalah seperti berikut,
 
 ```
 mkdir -p ~/devsecops-lab/{app,policy,reports,sbom,keys}
@@ -62,16 +58,9 @@ curl --version
 docker info --format '{{json .SecurityOptions}}'
 ```
 
-Dikarenakan lingkungan dasar sistem operasi yang dibutuhkan adalah menggunakan linux
+Dikarenakan lingkungan dasar sistem operasi yang dibutuhkan adalah menggunakan linux sedangkan lingkungan sistem operasi yang digunakan perangkat ini (laptop pribadi) untuk perkuliahan ini berbasis windows, maka perlu dilakukan penyesuaian sistem operasi terlebih dahulu. Opsi yang bisa dijadikan pertimbangan adalah menggunakan linux sebagai OS sampingan yang harus menerima sebagian partisi dari OS utama (windows) dengan cara dual boot, menggunakan Virtual Machine yang dapat memakan sumber daya yang cukup besar, dan menggunakan linux sebagai subsystem dari windows dengan menggunakan fitur WSL (Windows Subsystem for Linux). Setelah beberapa pertimbangan, penulis memutuskan memilih penggunaan WSL sebagai dasar lingkungan sistem operasi yang dibutuhkan dalam mata kuliah ini.
 
-sedangkan lingkungan sistem operasi yang digunakan perangkat ini (laptop pribadi) untuk perkuliahan ini berbasis windows, maka perlu dilakukan penyesuaian sistem operasi terlebih dahulu. Opsi yang bisa dijadikan pertimbangan adalah menggunakan linux sebagai OS sampingan yang harus menerima sebagian partisi dari OS utama (windows) dengan cara dual boot, menggunakan Virtual Machine yang dapat memakan sumber daya yang cukup besar, dan menggunakan linux sebagai subsystem dari windows dengan menggunakan fitur WSL (Windows Subsystem for Linux). Setelah beberapa pertimbangan, penulis memutuskan memilih penggunaan WSL sebagai dasar lingkungan sistem operasi yang dibutuhkan dalam mata kuliah ini.
-
-Adapun beberapa informasi dokumentasi dan tahapan instalasi dari WSL dapat dilihat secara
-
-online melalui laman https://learn.microsoft.com/en-us/windows/wsl/install. Instalasi WSL dapat diawali dengan menuliskan perintah wsl --install pada powershell yang telah diberi akses sebagai administrator. Kemudian setelah instalasi berhasil, gunakan perintah wsl --version untuk mengecek apakah WSL sudah terpasang dengan sesuai. Selanjutnya adalah mengunduh distro linux untuk yang akan digunakan dari WSL, gunakan perintah wsl --list --online untuk melihat list dari distro linux [URL 🔗](https://learn.microsoft.com/en-us/windows/wsl/install)
-
-
-yang tersedia untuk diunduh. Setelah menentukan pilihan distro, unduh distro yang diinginkan menggunakan perintah wsl --install -d [NamaDistro]. Terakhir, untuk melihat list dari distribusi linux yang telah terpasang beserta versinya dapat menggunakan perintah wsl --list --verbose, gunakan perintah wsl.exe atau wsl.exe --distribution [NamaDistro] untuk menjalankan linux dengan distro default atau spesifik.
+Adapun beberapa informasi dokumentasi dan tahapan instalasi dari WSL dapat dilihat secara online melalui laman https://learn.microsoft.com/en-us/windows/wsl/install. Instalasi WSL dapat diawali dengan menuliskan perintah ```wsl --install``` pada powershell yang telah diberi akses sebagai administrator. Kemudian setelah instalasi berhasil, gunakan perintah ```wsl --version``` untuk mengecek apakah WSL sudah terpasang dengan sesuai. Selanjutnya adalah mengunduh distro linux untuk yang akan digunakan dari WSL, gunakan perintah ```wsl --list --online``` untuk melihat list dari distro linux yang tersedia untuk diunduh. Setelah menentukan pilihan distro, unduh distro yang diinginkan menggunakan perintah ```wsl --install -d [NamaDistro]```. Terakhir, untuk melihat list dari distribusi linux yang telah terpasang beserta versinya dapat menggunakan perintah ```wsl --list --verbose```, gunakan perintah ```wsl.exe``` atau ```wsl.exe --distribution [NamaDistro]``` untuk menjalankan linux dengan distro default atau spesifik.
 
 *Gambar 1. Mengecek versi wsl, list distro yang available, dan status distro yang telah terpasang*
 
