@@ -22,7 +22,9 @@ Adapun tujuan dari pelaksanaan praktikum pengantar ini adalah sebagai berikut:
 
 4. Menyusun dan memverifikasi baseline (titik awal) laboratorium pengujian yang aman, terstandarisasi, dan siap digunakan untuk eksperimen selanjutnya.
 
-![gambar1.1](TUGASDEVSECOPS/gambarTugas1.1.png)
+![gambar1.1](<[TUGAS DEVSECOPS/gambarTugas1.1.png](https://github.com/ociit/DevSecOps/blob/main/TUGAS%20DEVSECOPS/gambarTugas1.1.png)>)
+
+*Gambar 1.1 Empat kuadran Hubungan Bisnis dan IT*
 
 Pada masa lampau, lulusan IT dari sudut pandang bisnis hanya sebatas solusi technical bagi bisnis dalam arti lulusan IT sebagai IT Support atau Tech Support yang membantu bisnis dalam segi penggunaan dan pemanfaatan teknologi. Namun, kian waktu pandangan akan IT semakin menjarah ke ranah core bisnis, yaitu sebagai Core Bisnis Support, seperti kebanyakan startup pada tahun 2020. Secara umum, bisnis terdiri atas 4 kuadran yang berhubungan. Pada kuadran Bisnis-Strategic, sekumpulan petinggi bisnis membangun sebuah rancangan bisnis dalam skala tertentu yang biasa disebut sebagai RENSTRA (Rencana Strategis). Kemudian pada kuadran IT-Strategic, bagian technology ataupun IT bisnis membangun sebuah rangkaian Master Plan dan juga Blueprint untuk menyelaraskan RENSTRA yang telah dibangun. Turun ke kuadran Bisnis-Operational, RENSTRA yang telah dibuat akan dieksekusi menjadi berbagai susun RENJA (rencana kerja). RENJA dan juga Master Plan atau Blueprint ini akan membentuk sebuah project-project yang nantinya akan dikerjakan oleh staff eksekutor dalam pekerjaan mereka, hal ini terdapat pada Kuadran IT-Operational.
 
