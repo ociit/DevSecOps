@@ -74,12 +74,12 @@ Catatan beban: Minggu 13 memadatkan tiga bab (11–13) dan Minggu 14 memadatkan 
 | No | Nama Tugas | Tautan |
 | :---: | :--- | :---: |
 | 1 | Tugas 1 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_1.md>) |
-| 2 | Tugas 2 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_2.md>) |
-| 3 | Tugas 3 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
-| 4 | Tugas 4 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_4.md>) |
-| 5 | Tugas 5 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_5.md>) |
-| 6 | Tugas 6 & PMB | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_6_&_PMB.md>) |
-| 7 | Tugas 7 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
-| 8 | Tugas 8 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
-| 9 | Tugas 9 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_1/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
+| 2 | Tugas 2 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_2/3126640024_Rasyid Ridho_DevSecOps_Bab_2.md>) |
+| 3 | Tugas 3 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_3/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
+| 4 | Tugas 4 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_4/3126640024_Rasyid Ridho_DevSecOps_Bab_4.md>) |
+| 5 | Tugas 5 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_5/3126640024_Rasyid Ridho_DevSecOps_Bab_5.md>) |
+| 6 | Tugas 6 & PMB | [Lihat Repo](<./Tugas_DevSecOps/Tugas_6/3126640024_Rasyid Ridho_DevSecOps_Bab_6_&_PMB.md>) |
+| 7 | Tugas 7 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_3/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
+| 8 | Tugas 8 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_3/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
+| 9 | Tugas 9 | [Lihat Repo](<./Tugas_DevSecOps/Tugas_3/3126640024_Rasyid Ridho_DevSecOps_Bab_3.md>) |
 | 10 | Video Ujian Praktik | [Lihat Youtube](<https://www.youtube.com/watch?v=0ObKN40VATU>) |
